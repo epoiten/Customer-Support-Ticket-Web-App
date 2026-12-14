@@ -14,9 +14,9 @@
 
 * **Roner Lamadrid Chichirita** — Backend Engineering, Database Schema & Flask Routing
 
-* **Linda** — Front-End Architecture, Responsive UI/UX Styling & Template Design
+* **Linda Balden** — Front-End Architecture, Responsive UI/UX Styling & Template Design
 
-* **Franz** — Client-Side JavaScript Validation, Interactive Character Counter & Quality Assurance Testing
+* **Francesco Galleri** — Client-Side JavaScript Validation, Interactive Character Counter & Quality Assurance Testing
 
 ## Overview & Business Problem
 
